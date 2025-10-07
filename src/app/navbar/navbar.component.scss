@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e293b; // dark slate color
+  padding: 0.8rem 1.5rem;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+
+  .nav-left a {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-weight: 500;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: #ffffff;
+    }
+
+    &.active {
+      color: #3b82f6;
+      font-weight: 600;
+    }
+  }
+
+  .nav-right button {
+    background: #ef4444; // red
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background: #dc2626;
+    }
+  }
+}

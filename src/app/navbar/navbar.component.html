@@ -1,0 +1,12 @@
+<nav class="navbar">
+  <div class="nav-left">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+      Home
+    </a>
+    <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+  </div>
+
+  <div class="nav-right" *ngIf="isLoggedIn()">
+    <button (click)="logout()">Logout</button>
+  </div>
+</nav>

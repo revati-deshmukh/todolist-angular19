@@ -1,0 +1,70 @@
+<div class="form-container">
+<h2>Basic Angular Form</h2>
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+<!-- Text input -->
+<label>Full Name:</label>
+<input type="text" formControlName="fullName" />
+
+
+<!-- Email -->
+<label>Email:</label>
+<input type="email" formControlName="email" />
+
+
+<!-- Password -->
+<label>Password:</label>
+<input type="password" formControlName="password" />
+
+
+<!-- Number -->
+<label>Age:</label>
+<input type="number" formControlName="age" />
+
+
+<!-- Radio buttons -->
+<label>Gender:</label>
+<div>
+<input type="radio" formControlName="gender" value="male" /> Male
+<input type="radio" formControlName="gender" value="female" /> Female
+<input type="radio" formControlName="gender" value="other" /> Other
+</div>
+
+
+<!-- Checkboxes -->
+<label>Hobbies:</label>
+<div formGroupName="hobbies">
+<input type="checkbox" formControlName="reading" /> Reading
+<input type="checkbox" formControlName="sports" /> Sports
+<input type="checkbox" formControlName="music" /> Music
+</div>
+
+
+<!-- Select dropdown -->
+<label>Country:</label>
+<select formControlName="country">
+<option value="">Select...</option>
+<option value="us">USA</option>
+<option value="uk">UK</option>
+<option value="in">India</option>
+</select>
+
+
+<!-- Date -->
+<label>Date of Birth:</label>
+<input type="date" formControlName="dob" />
+
+
+<!-- Textarea -->
+<label>Comments:</label>
+<textarea formControlName="comments"></textarea>
+
+
+<!-- Checkbox -->
+<div>
+<input type="checkbox" formControlName="newsletter" /> Subscribe to newsletter
+</div>
+
+
+<button type="submit">Submit</button>
+</form>
+</div>
