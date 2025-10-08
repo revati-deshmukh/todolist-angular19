@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "aa71",
+      "name": "Revati",
+      "email": "revati@gmail.com",
+      "age": 22
+    },
+    {
+      "id": "b1ab",
+      "name": "Veronica",
+      "email": "veronica@gmail.com",
+      "age": 23
+    }
+  ]
+}

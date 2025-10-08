@@ -1,0 +1,15 @@
+<div class="user-form">
+  <h2>Add User</h2>
+  <input [ngModel]="name()" (ngModelChange)="name.set($event)" placeholder="Name">
+  <input [ngModel]="email()" (ngModelChange)="email.set($event)" placeholder="Email">
+  <input [ngModel]="age()" (ngModelChange)="age.set($event)" placeholder="Age" type="number">
+  <button (click)="addUser()">Add User</button>
+
+  <h3>User List</h3>
+  <ul>
+    <li *ngFor="let user of users()">
+      {{ user.name }} ({{ user.email }}) - {{ user.age }}
+      <button (click)="deleteUser(user.id!)">❌</button>
+    </li>
+  </ul>
+</div>
