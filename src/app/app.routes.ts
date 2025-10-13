@@ -14,6 +14,6 @@ export const routes: Routes = [
   {
     path: 'dashboard',
     component: DashboardComponent,
-    canActivate: [authGuard], // ✅ Guard applied here
+    canActivate: [authGuard],
   },
 ];
